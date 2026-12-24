@@ -17,7 +17,7 @@ import {
   API_HEADERS,
 } from "./core.js";
 
-const PANEL_URL = "https://mahdijavid370.github.io/zizifn/";
+const PANEL_URL = "https://mahdijavid370.github.io/zizifn";
 
 let panelHtml = null;
 let panelPromise = null;
